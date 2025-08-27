@@ -1,0 +1,20 @@
+{
+  "short_name": "LsquaredFlows",
+  "name": "LsquaredFlows",
+  "icons": [
+    {
+      "src": "u3944388668_Generate_a_logo_for_my_AI_automation_agency_calle_0fe046f4-ec87-4c65-9692-28bc9b34d1c5_1.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "u3944388668_Generate_a_logo_for_my_AI_automation_agency_calle_0fe046f4-ec87-4c65-9692-28bc9b34d1c5_1.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ],
+  "start_url": ".",
+  "display": "standalone",
+  "theme_color": "#000000",
+  "background_color": "#ffffff"
+} 
