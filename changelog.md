@@ -3,6 +3,10 @@
 ## [Unreleased]
 
 ### 🚀 Recent Updates (Latest Session)
+- **Added Terms of Service to header navigation** - Moved Terms and Privacy Policy links to main header navigation for better visibility and accessibility
+- **Enhanced header navigation** - Added "Terms" and "Privacy" links to header navigation with proper spacing and responsive design
+- **Optimized navigation spacing** - Adjusted gap and font sizes to accommodate 6 navigation items (About, Services, Process, Contact, Terms, Privacy)
+- **Improved mobile navigation** - Reduced font size and spacing for mobile devices to ensure all links fit properly
 - **Added comprehensive Terms of Service** - Created detailed terms covering client responsibilities, liability limitations, data protection, and legal compliance
 - **Implemented Terms of Service page** - Built professional terms page with clear sections, icons, and responsive design matching site theme
 - **Enhanced footer with legal links** - Added Terms of Service link alongside Privacy Policy in organized legal links section
